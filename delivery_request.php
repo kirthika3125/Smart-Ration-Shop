@@ -181,7 +181,7 @@ SMART RATION SHOP – QUEUE AND DELIVERY MANAGEMENT SYSTEM
 
 <div class="main">
 
-<h2>Ration Request Form</h2>
+<h2>Delivery Request Form</h2>
 
 <form method="post">
 
